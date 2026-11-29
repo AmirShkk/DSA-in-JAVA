@@ -346,6 +346,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0543-diameter-of-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1020-number-of-enclaves](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1020-number-of-enclaves/) | Medium |
@@ -428,6 +429,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0207-course-schedule](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [0994-rotting-oranges](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0994-rotting-oranges/) | Medium |
@@ -546,6 +548,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0207-course-schedule](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0841-keys-and-rooms/) | Medium |
 ## Graph Coloring
 | Problem Name | Difficulty |
@@ -559,8 +562,17 @@ problem solving in Leetcode and geeksforgeeks
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0207-course-schedule/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0207-course-schedule/) | Medium |
+## Kosaraju's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
+## Tarjan's SCC Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
 <!---LeetCode Topics End-->
