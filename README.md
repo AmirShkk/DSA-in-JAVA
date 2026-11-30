@@ -318,6 +318,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0347-top-k-frequent-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0658-find-k-closest-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0658-find-k-closest-elements/) | Medium |
+| [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1046-last-stone-weight/) | Easy |
 ## Prefix Sum
@@ -345,6 +346,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
+| [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0841-keys-and-rooms/) | Medium |
@@ -428,6 +430,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0200-number-of-islands](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
+| [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0841-keys-and-rooms/) | Medium |
@@ -547,6 +550,7 @@ problem solving in Leetcode and geeksforgeeks
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
+| [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0841-keys-and-rooms/) | Medium |
@@ -575,4 +579,12 @@ problem solving in Leetcode and geeksforgeeks
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
+## Dijkstra's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
 <!---LeetCode Topics End-->
