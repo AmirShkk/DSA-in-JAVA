@@ -11,7 +11,7 @@ class pair implements Comparable<pair>{
 }
 class Solution {
     public int networkDelayTime(int[][] times, int n, int k) {
-    List<List<List<Integer>>> adj=new ArrayList<>();
+    List<List<pair>> adj=new ArrayList<>();
     for(int i=0;i<n;i++){
         adj.add(new ArrayList<>());
     }
@@ -19,9 +19,7 @@ class Solution {
             int src=times[i][0];
             int target=times[i][1];
             int timereq=times[i][2];
-            List<Integer> arr=new ArrayList<>();
-            arr.add(target-1);arr.add(timereq);
-            adj.get(src-1).add(arr);
+            adj.get(src-1).add(new pair(target-1,timereq));
         }
     int [] arr=new int[n];
     Arrays.fill(arr,Integer.MAX_VALUE);
@@ -33,8 +31,8 @@ class Solution {
         int val=p.val;
         int dist=p.dist;
         for(int i=0;i<adj.get(val).size();i++){
-            int el=adj.get(val).get(i).get(0);
-            int eldist=adj.get(val).get(i).get(1);
+            int el=adj.get(val).get(i).val;
+            int eldist=adj.get(val).get(i).dist;
             int newdist=dist+eldist;
             if(arr[el]<=newdist) continue;
             hp.add(new pair(el,newdist));
