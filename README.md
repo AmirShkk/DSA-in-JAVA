@@ -99,6 +99,7 @@ problem solving in Leetcode and geeksforgeeks
 | [1514-path-with-maximum-probability](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1552-magnetic-force-between-two-balls](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1673-find-the-most-competitive-subsequence](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
@@ -117,6 +118,7 @@ problem solving in Leetcode and geeksforgeeks
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1552-magnetic-force-between-two-balls](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -323,6 +325,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0973-k-closest-points-to-origin](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1046-last-stone-weight/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -355,6 +358,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0938-range-sum-of-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1020-number-of-enclaves](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
@@ -383,6 +387,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0861-score-after-flipping-matrix](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [0994-rotting-oranges](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1020-number-of-enclaves/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -440,6 +445,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0994-rotting-oranges](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -547,6 +553,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1020-number-of-enclaves](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1020-number-of-enclaves/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -592,4 +599,5 @@ problem solving in Leetcode and geeksforgeeks
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
 <!---LeetCode Topics End-->
