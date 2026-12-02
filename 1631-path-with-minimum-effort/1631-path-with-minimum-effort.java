@@ -22,7 +22,6 @@ class Solution {
     int []r={-1,0,1,0};
     int [] c={0,-1,0,1};
     while(!hp.isEmpty()){
-        System.out.println(hp.peek().row);
         quad q=hp.remove();
          int maxeffort=q.maxeffort;int row=q.row;int col=q.col;
          int val=heights[row][col];
