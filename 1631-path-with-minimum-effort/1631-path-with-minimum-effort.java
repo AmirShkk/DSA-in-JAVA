@@ -23,6 +23,9 @@ class Solution {
         quad q=hp.remove();
          int diff=q.diff;int i=q.i;int j=q.j;
          int val=heights[i][j];
+        if(diff>max[i][j] && max[i][j]!=Integer.MAX_VALUE){
+             continue;
+        }
         if(i<heights.length-1){
             int secondval=heights[i+1][j];
             int newdiff=Math.max(diff,Math.abs(secondval-val));
