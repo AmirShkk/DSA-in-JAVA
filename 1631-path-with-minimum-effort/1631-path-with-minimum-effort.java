@@ -1,12 +1,12 @@
 class quad implements Comparable<quad>{
-    int diff;int i;int j;
-    quad(int diff,int i,int j){
-        this.diff=diff;
-        this.i=i;
-        this.j=j;
+    int maxeffort;int row;int col;
+    quad(int maxeffort,int row,int col){
+        this.maxeffort=maxeffort;
+        this.row=row;
+        this.col=col;
     }
     public int compareTo(quad q){
-        return this.diff-q.diff;
+        return this.maxeffort-q.maxeffort;
     }
 }
 class Solution {
@@ -19,43 +19,25 @@ class Solution {
         Arrays.fill(el,Integer.MAX_VALUE);
     }
     max[0][0]=0;
+    int []r={-1,0,1,0};
+    int [] c={0,-1,0,1};
     while(!hp.isEmpty()){
+        System.out.println(hp.peek().row);
         quad q=hp.remove();
-         int diff=q.diff;int i=q.i;int j=q.j;
-         int val=heights[i][j];
-         if(i==n && j==heights[i].length-1) break;
-        if(diff>max[i][j] && max[i][j]!=Integer.MAX_VALUE){
-             continue;
-        }
-        if(i<heights.length-1){
-            int secondval=heights[i+1][j];
-            int newdiff=Math.max(diff,Math.abs(secondval-val));
-            if(newdiff<max[i+1][j]){
-                hp.add(new quad(newdiff,i+1,j));
-                max[i+1][j]=newdiff;
-            }}
-        if(j<heights[i].length-1){
-            int secondval=heights[i][j+1];
-            int newdiff=Math.max(diff,Math.abs(secondval-val));
-            if(newdiff<max[i][j+1]){
-                hp.add(new quad(newdiff,i,j+1));
-                max[i][j+1]=newdiff;
-            }}
-        if(i>0){
-            int secondval=heights[i-1][j];
-            int newdiff=Math.max(diff,Math.abs(secondval-val));
-            if(newdiff<max[i-1][j]){
-                hp.add(new quad(newdiff,i-1,j));
-                max[i-1][j]=newdiff;
-            }}
-        if(j>0){
-            int secondval=heights[i][j-1];
-            int newdiff=Math.max(diff,Math.abs(secondval-val));
-            if(newdiff<max[i][j-1]){
-                hp.add(new quad(newdiff,i,j-1));
-                max[i][j-1]=newdiff;
-            }
-        }    
+         int maxeffort=q.maxeffort;int row=q.row;int col=q.col;
+         int val=heights[row][col];
+         if(row==n && col==heights[row].length-1) break;
+         if(maxeffort>max[row][col] && max[row][col]!=Integer.MAX_VALUE) continue;
+         for(int i=0;i<=3;i++){
+            int newRow=row+r[i];
+            int newCol=col+c[i];
+            if(newCol<0 || newRow<0 || newCol==heights[row].length || newRow==n+1) continue;
+            int e=Math.abs(val-heights[newRow][newCol]);
+            int neweffort=Math.max(e,maxeffort);
+            if(neweffort<max[newRow][newCol]){
+                hp.add(new quad(neweffort,newRow,newCol));
+                max[newRow][newCol]=neweffort;
+            }}    
     }
     return max[n][heights[n].length-1];
      
