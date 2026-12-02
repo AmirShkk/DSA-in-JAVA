@@ -1,4 +1,4 @@
-class triplet implements Comparable<triplet>{
+class triplet{
     int city;
     int totalsteptaken;
     int totalcost;
@@ -7,12 +7,10 @@ class triplet implements Comparable<triplet>{
         this.totalsteptaken=totalsteptaken;
         this.totalcost=totalcost;
     } 
-    public int compareTo(triplet t){
-        return this.totalsteptaken-t.totalsteptaken;
-    }
 }
 class Solution {
     public int findCheapestPrice(int n, int[][] flights, int src, int dst, int k) {
+    // adjlist   
     List<List<List<Integer>>> adjlist=new ArrayList<>();
     int [] cost=new int[n];
     for(int i=0;i<n;i++) adjlist.add(new ArrayList<>());    
@@ -24,7 +22,8 @@ class Solution {
         innerlist.add(end);innerlist.add(price);
         adjlist.get(strt).add(innerlist);
     }
-    PriorityQueue<triplet> hp=new PriorityQueue<>();
+    // dijsktra algorithm
+    Queue<triplet> hp=new LinkedList<>();
     hp.add(new triplet(src,0,0));
     Arrays.fill(cost,Integer.MAX_VALUE);
     cost[src]=0;
