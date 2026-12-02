@@ -23,6 +23,7 @@ class Solution {
         quad q=hp.remove();
          int diff=q.diff;int i=q.i;int j=q.j;
          int val=heights[i][j];
+         if(i==n && j==heights[i].length-1) break;
         if(diff>max[i][j] && max[i][j]!=Integer.MAX_VALUE){
              continue;
         }
