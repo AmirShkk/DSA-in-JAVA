@@ -14,13 +14,16 @@ class Solution {
     public int minCostConnectPoints(int[][] points) {
     PriorityQueue<triplet> hp=new PriorityQueue<>();
     int sum=0;
+    int visitedcount=0;
     boolean [] visited=new boolean[points.length];
     hp.add(new triplet(0,-1,0));
     while(!hp.isEmpty()){
+        if(visitedcount==points.length) break;
         triplet t=hp.remove();
         int point=t.point;int parent=t.parent;int dist=t.dist;
         if(visited[point]) continue;
         visited[point]=true;
+        visitedcount++;
         sum+=dist;
         int xcord=points[point][0];int ycord=points[point][1];
         for(int i=0;i<points.length;i++){
