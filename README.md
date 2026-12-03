@@ -99,6 +99,7 @@ problem solving in Leetcode and geeksforgeeks
 | [1514-path-with-maximum-probability](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1552-magnetic-force-between-two-balls](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1673-find-the-most-competitive-subsequence](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
@@ -557,6 +558,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1020-number-of-enclaves](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1020-number-of-enclaves/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -569,6 +571,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0841-keys-and-rooms/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Graph Coloring
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -606,4 +609,20 @@ problem solving in Leetcode and geeksforgeeks
 | [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
+## Minimum Spanning Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Prim's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Kruskal's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Borůvka's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 <!---LeetCode Topics End-->
