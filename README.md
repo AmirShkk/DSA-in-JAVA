@@ -195,6 +195,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0973-k-closest-points-to-origin](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1759-count-number-of-homogenous-substrings](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1759-count-number-of-homogenous-substrings/) | Medium |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
+| [2139-minimum-moves-to-reach-target-score](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2139-minimum-moves-to-reach-target-score/) | Medium |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -536,6 +537,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0861-score-after-flipping-matrix](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [1673-find-the-most-competitive-subsequence](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
+| [2139-minimum-moves-to-reach-target-score](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2139-minimum-moves-to-reach-target-score/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
