@@ -29,6 +29,7 @@
 // }
 class Solution {
     static int [] parentarr;
+    static int [] size;
     public int find(int element){
         while(element!=parentarr[element]){
           element=parentarr[element];
@@ -36,14 +37,25 @@ class Solution {
         return element;
     }
     public void union(int parent,int child){
-        int grpleaderParent=find(parent);
-        int grpleaderChild=find(child);
-        parentarr[grpleaderChild]=grpleaderParent;
+        int grpleader1=find(parent);
+        int grpleader2=find(child);
+        if(size[grpleader1]>size[grpleader2]){
+            parentarr[grpleader1]=grpleader2;
+            size[grpleader1]+=1;
+        }
+        else{
+             parentarr[grpleader2]=grpleader1;
+             size[grpleader2]+=1;
+    }
     }
     public int findCircleNum(int[][] isConnected) {
     int n=isConnected.length;
     parentarr=new int[n+1];
-    for(int i=0;i<n;i++) parentarr[i]=i;
+    size=new int[n+1];
+    for(int i=0;i<n;i++){
+        parentarr[i]=i;
+        size[i]=1;
+    }
     for(int i=0;i<n;i++){
         for(int j=0;j<isConnected[i].length;j++){
            if(i==j) continue;
