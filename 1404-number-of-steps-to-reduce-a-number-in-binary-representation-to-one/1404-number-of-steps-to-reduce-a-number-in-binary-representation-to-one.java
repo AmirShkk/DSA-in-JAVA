@@ -10,7 +10,6 @@ class Solution {
                 s1.replace(i,i+1,"0");
                 i--;
             }
-            System.out.println(i);
             if(i==-1) s1.insert(0,"1");
             else s1.replace(i,i+1,"1");
         }
