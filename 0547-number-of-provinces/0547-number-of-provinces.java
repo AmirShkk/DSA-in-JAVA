@@ -41,11 +41,11 @@ class Solution {
         int grpleader2=find(child);
         if(size[grpleader1]>size[grpleader2]){
             parentarr[grpleader2]=grpleader1;
-            size[grpleader2]+=size[grpleader1];
+            size[grpleader1]+=size[grpleader2];
         }
         else{
              parentarr[grpleader1]=grpleader2;
-             size[grpleader1]+=size[grpleader2];
+             size[grpleader2]+=size[grpleader1];
     }
     }
     public int findCircleNum(int[][] isConnected) {
