@@ -31,10 +31,10 @@ class Solution {
     static int [] parentarr;
     static int [] size;
     public int find(int element){
-        while(element!=parentarr[element]){
-          element=parentarr[element];
-        }
-        return element;
+        if(element==parentarr[element]) return element;
+        int grpleader=find(parentarr[element]);
+        parentarr[element]=grpleader;
+        return grpleader;
     }
     public void union(int parent,int child){
         int grpleader1=find(parent);
