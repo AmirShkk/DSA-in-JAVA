@@ -359,6 +359,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
+| [0684-redundant-connection](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0684-redundant-connection/) | Medium |
 | [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -446,6 +447,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0200-number-of-islands](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
+| [0684-redundant-connection](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0684-redundant-connection/) | Medium |
 | [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -562,6 +564,7 @@ problem solving in Leetcode and geeksforgeeks
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
+| [0684-redundant-connection](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0684-redundant-connection/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1020-number-of-enclaves](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
@@ -571,6 +574,7 @@ problem solving in Leetcode and geeksforgeeks
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
+| [0684-redundant-connection](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0684-redundant-connection/) | Medium |
 | [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
