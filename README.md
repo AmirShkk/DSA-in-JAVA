@@ -21,6 +21,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0567-permutation-in-string](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0567-permutation-in-string/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0645-set-mismatch](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0645-set-mismatch/) | Easy |
+| [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
 | [2956-find-common-elements-between-two-arrays](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
@@ -40,6 +41,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0402-remove-k-digits](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0402-remove-k-digits/) | Medium |
 | [0443-string-compression](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0443-string-compression/) | Medium |
 | [0567-permutation-in-string](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0567-permutation-in-string/) | Medium |
+| [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/) | Medium |
 | [1759-count-number-of-homogenous-substrings](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1759-count-number-of-homogenous-substrings/) | Medium |
@@ -89,6 +91,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0645-set-mismatch](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0645-set-mismatch/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0658-find-k-closest-elements/) | Medium |
+| [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [0735-asteroid-collision](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0735-asteroid-collision/) | Medium |
 | [0861-score-after-flipping-matrix](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -243,6 +246,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0645-set-mismatch](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0645-set-mismatch/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0658-find-k-closest-elements/) | Medium |
+| [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1552-magnetic-force-between-two-balls](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
 ## Divide and Conquer
@@ -360,6 +364,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0543-diameter-of-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0684-redundant-connection/) | Medium |
+| [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -448,6 +453,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0207-course-schedule](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0684-redundant-connection/) | Medium |
+| [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -565,6 +571,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0200-number-of-islands](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0684-redundant-connection/) | Medium |
+| [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1020-number-of-enclaves](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
