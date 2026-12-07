@@ -93,6 +93,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0658-find-k-closest-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [0735-asteroid-collision](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0735-asteroid-collision/) | Medium |
+| [0827-making-a-large-island](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0827-making-a-large-island/) | Hard |
 | [0861-score-after-flipping-matrix](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0994-rotting-oranges](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0994-rotting-oranges/) | Medium |
@@ -369,6 +370,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
+| [0827-making-a-large-island](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0827-making-a-large-island/) | Hard |
 | [0841-keys-and-rooms](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1020-number-of-enclaves](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1020-number-of-enclaves/) | Medium |
@@ -399,6 +401,7 @@ problem solving in Leetcode and geeksforgeeks
 | ------- | ------- |
 | [0085-maximal-rectangle](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0200-number-of-islands](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0200-number-of-islands/) | Medium |
+| [0827-making-a-large-island](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0827-making-a-large-island/) | Hard |
 | [0861-score-after-flipping-matrix](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [0994-rotting-oranges](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1020-number-of-enclaves/) | Medium |
@@ -458,6 +461,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0802-find-eventual-safe-states/) | Medium |
+| [0827-making-a-large-island](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0827-making-a-large-island/) | Hard |
 | [0841-keys-and-rooms](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [0994-rotting-oranges](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0994-rotting-oranges/) | Medium |
@@ -573,6 +577,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0684-redundant-connection](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0684-redundant-connection/) | Medium |
 | [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0827-making-a-large-island](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0827-making-a-large-island/) | Hard |
 | [1020-number-of-enclaves](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
