@@ -68,15 +68,11 @@ class Solution {
                 if(j>0 && grid[i][j-1]==1){
                     leader2=find((i*n)+(j-1));
                     if(leader1!=leader2) area+=size[leader2];
-                    System.out.print(area);
                 }
                 if(i<(n-1) && grid[i+1][j]==1){
                      leader3=find(((i+1)*n)+j);
-                     System.out.print(area);
                     if(leader3!=leader1 && leader3!=leader2) {
                         area+=size[leader3];   
-                        System.out.print(area);
-                        System.out.println();
                 }
                 }
                 if(j<(n-1) && grid[i][j+1]==1){
