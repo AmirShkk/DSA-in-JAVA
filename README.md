@@ -24,6 +24,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
+| [2653-sliding-subarray-beauty](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2653-sliding-subarray-beauty/) | Medium |
 | [2956-find-common-elements-between-two-arrays](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -110,6 +111,7 @@ problem solving in Leetcode and geeksforgeeks
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
+| [2653-sliding-subarray-beauty](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2653-sliding-subarray-beauty/) | Medium |
 | [2956-find-common-elements-between-two-arrays](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -156,6 +158,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0567-permutation-in-string](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0567-permutation-in-string/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0658-find-k-closest-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0658-find-k-closest-elements/) | Medium |
+| [2653-sliding-subarray-beauty](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2653-sliding-subarray-beauty/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
