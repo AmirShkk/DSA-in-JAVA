@@ -18,6 +18,7 @@ class User{
         followers=new HashSet<>();
     }
     void addTweet(Tweet T){
+        if(tweetOfUser.size()==10) tweetOfUser.remove(tweetOfUser.size()-1);
         tweetOfUser.add(0,T);
     }
     void follows(int followeeId){
@@ -57,19 +58,15 @@ class Twitter {
             }
         }
         int count=0;
-        ;
         for(Tweet t:userMap.get(userId).tweetOfUser){
             pq.add(t);
             count++;
             if(count==10) break;
         }
-        System.out.println();
-        count=0;
         while(!pq.isEmpty()){
             Tweet t=pq.remove();
             int tweetId=t.tweetId;
             feed.add(tweetId);
-            count++;
             if(feed.size()==10) break;
         }
         return feed;
