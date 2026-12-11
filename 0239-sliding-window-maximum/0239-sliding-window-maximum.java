@@ -1,19 +1,26 @@
 class Solution {
     public int[] maxSlidingWindow(int[] nums, int k) {
-    TreeMap<Integer,Integer> hm=new TreeMap<>(Collections.reverseOrder());
+    Deque<Integer> dq=new ArrayDeque<>();
     int [] ans=new int[nums.length-(k-1)];
-    int i=0;int j=0;int l=0;
-    while(j<nums.length){
-        if(hm.containsKey(nums[j])) hm.put(nums[j],hm.get(nums[j])+1);
-        else hm.put(nums[j],1);
-        if((j-i)+1==k){
-            ans[l++]=hm.firstKey();
-            if(hm.get(nums[i])==1) hm.remove(nums[i]);
-            else hm.put(nums[i],hm.get(nums[i])-1);
-            i++;
+    int i=0;
+    while(i<(k-1)){
+        int ele=nums[i];
+        while(!dq.isEmpty() && nums[dq.getLast()]<=ele) dq.pollLast();
+        dq.offerLast(i);
+        i++;
+    }
+    int l=0;
+    while(l<ans.length){
+        int ele=nums[i];
+        while(!dq.isEmpty() && nums[dq.getLast()]<=ele) dq.pollLast();
+        dq.offerLast(i);
+        // max in sliding window
+        ans[l]=nums[dq.getFirst()];
+        //
+        if(!dq.isEmpty() && dq.getFirst()==l) dq.pollFirst();
+        l++;
+        i++;
         }
-        j++;
-    }    
     return ans;
     }
 }
