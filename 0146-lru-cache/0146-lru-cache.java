@@ -20,20 +20,25 @@ class LRUCache {
         this.head.next=tail;
         this.tail.prev=head;
     }
+    public void addAtEnd(node n){
+         n.next=tail;
+         n.prev=tail.prev;
+         tail.prev=n;
+         n.prev.next=n;
+    }
+    public void disconnecting(node n){
+        n.next.prev=n.prev;
+        n.prev.next=n.next;
+    }
     
     public int get(int key) {
         if(!hm.containsKey(key)) return -1;
         node n=hm.get(key);
         //disconnecting
-        n.next.prev=n.prev;
-        n.prev.next=n.next;
+        disconnecting(n);
         // adding at end;
-         n.next=tail;
-         n.prev=tail.prev;
-         tail.prev=n;
-         n.prev.next=n;
-
-         return n.val;
+        addAtEnd(n);
+        return n.val;
     }
     
     public void put(int key, int value) {
@@ -41,17 +46,12 @@ class LRUCache {
         if(hm.containsKey(key)){
         node t=hm.get(key);
          //removing
-         t.next.prev=t.prev;
-         t.prev.next=t.next;
+         disconnecting(t);
          // adding at end
-         n.next=tail;
-         n.prev=tail.prev;
-         tail.prev=n;
-         n.prev.next=n;
-
-         hm.put(key,n);
-         return;
-         }
+        addAtEnd(n);
+        hm.put(key,n);
+        return;
+        }
         else if(hm.size()==capacity){
             node t=head.next;
             head.next=t.next;
@@ -59,10 +59,7 @@ class LRUCache {
             hm.remove(t.key);
         }
         hm.put(key,n);
-        n.next=tail;
-        n.prev=tail.prev;
-        tail.prev=n;
-        n.prev.next=n;
+       addAtEnd(n);
     }
 }
 
