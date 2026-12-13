@@ -73,6 +73,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0041-first-missing-positive](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0041-first-missing-positive/) | Hard |
 | [0046-permutations](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0046-permutations/) | Medium |
+| [0051-n-queens](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0051-n-queens/) | Hard |
 | [0056-merge-intervals](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0056-merge-intervals/) | Medium |
 | [0078-subsets](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0078-subsets/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -224,6 +225,7 @@ problem solving in Leetcode and geeksforgeeks
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0022-generate-parentheses/) | Medium |
 | [0046-permutations](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0046-permutations/) | Medium |
+| [0051-n-queens](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0078-subsets/) | Medium |
 | [0113-path-sum-ii](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0113-path-sum-ii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0257-binary-tree-paths/) | Easy |
@@ -680,4 +682,8 @@ problem solving in Leetcode and geeksforgeeks
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0239-sliding-window-maximum/) | Hard |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
