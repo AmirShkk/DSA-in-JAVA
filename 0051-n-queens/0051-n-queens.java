@@ -13,29 +13,27 @@ class Solution {
     }
     public void possiblePlaceInIRow(int currentRow,int total,char [][] chessBoard,List<List<String>> ans){
     if(currentRow==total){
-        List<String> innerans=new ArrayList<>();
-        for(int i=0;i<chessBoard.length;i++){
-            String s="";
-            for(int j=0;j<chessBoard[i].length;j++){
-                if(chessBoard[i][j]=='Q') s+="Q";
-                else s+=".";
-            }
-            innerans.add(s);
-        }
-        ans.add(innerans);
-        return;
+       List<String> innerans=new ArrayList<>();
+       for(int i=0;i<chessBoard.length;i++){
+        innerans.add(new String(chessBoard[i]));
+       }
+       ans.add(innerans);
+       return;
     }
     for(int i=0;i<chessBoard[currentRow].length;i++){
         boolean safePlace=safePlace(currentRow,i,total,chessBoard);
         if(safePlace){
             chessBoard[currentRow][i]='Q';
             possiblePlaceInIRow(currentRow+1,total,chessBoard,ans);
-            chessBoard[currentRow][i]='\0';
+            chessBoard[currentRow][i]='.';
         }
     }
 }
     public List<List<String>> solveNQueens(int n) {
      char [][] chessBoard=new char[n][n];
+     for(int i=0;i<chessBoard.length;i++){
+        Arrays.fill(chessBoard[i],'.');
+     }
      List<List<String>> ans=new ArrayList<>(); 
      possiblePlaceInIRow(0,n,chessBoard,ans);
      return ans;
