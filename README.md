@@ -121,6 +121,7 @@ problem solving in Leetcode and geeksforgeeks
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
+| [2596-check-knight-tour-configuration](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2653-sliding-subarray-beauty](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2653-sliding-subarray-beauty/) | Medium |
 | [2956-find-common-elements-between-two-arrays](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
 ## Binary Search
@@ -205,6 +206,7 @@ problem solving in Leetcode and geeksforgeeks
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/) | Medium |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
+| [2596-check-knight-tour-configuration](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -398,6 +400,7 @@ problem solving in Leetcode and geeksforgeeks
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
+| [2596-check-knight-tour-configuration](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -429,6 +432,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0994-rotting-oranges](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [2596-check-knight-tour-configuration](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -494,6 +498,7 @@ problem solving in Leetcode and geeksforgeeks
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
+| [2596-check-knight-tour-configuration](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
