@@ -8,6 +8,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0001-two-sum](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0012-integer-to-roman](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0012-integer-to-roman/) | Medium |
+| [0013-roman-to-integer](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0013-roman-to-integer/) | Easy |
 | [0041-first-missing-positive](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0041-first-missing-positive/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
@@ -35,6 +36,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0003-longest-substring-without-repeating-characters](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0006-zigzag-conversion](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0006-zigzag-conversion/) | Medium |
 | [0012-integer-to-roman](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0012-integer-to-roman/) | Medium |
+| [0013-roman-to-integer](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0022-generate-parentheses](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0022-generate-parentheses/) | Medium |
 | [0038-count-and-say](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0038-count-and-say/) | Medium |
@@ -207,6 +209,7 @@ problem solving in Leetcode and geeksforgeeks
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0012-integer-to-roman/) | Medium |
+| [0013-roman-to-integer](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0013-roman-to-integer/) | Easy |
 | [0043-multiply-strings](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0043-multiply-strings/) | Medium |
 | [0231-power-of-two](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0231-power-of-two/) | Easy |
 | [0342-power-of-four](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0342-power-of-four/) | Easy |
