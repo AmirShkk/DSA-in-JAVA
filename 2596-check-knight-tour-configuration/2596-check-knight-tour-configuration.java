@@ -1,15 +1,17 @@
 class Solution {
     public boolean recursion(int i,int j,int current,int total,int [][] grid){
+        if( grid[i][j]!=current) return false;
         if(current==total) return true;
-        int ele=grid[i][j];
-        if( i>=2 && j>=1 && grid[i-2][j-1]==ele+1 && recursion(i-2,j-1,current+1,total,grid)) return true;
-        if(i>=2 && j<grid.length-1 && grid[i-2][j+1]==ele+1 && recursion(i-2,j+1,current+1,total,grid)) return true;
-        if(i<grid.length-2 && j>=1 && grid[i+2][j-1]==ele+1 && recursion(i+2,j-1,current+1,total,grid)) return true;
-        if( i<grid.length-2 && j<grid.length-1 && grid[i+2][j+1]==ele+1 && recursion(i+2,j+1,current+1,total,grid)) return true;
-        if(i>=1 && j>=2 && grid[i-1][j-2]==ele+1 && recursion(i-1,j-2,current+1,total,grid)){return true;}
-        if(i>=1 && j<grid.length-2 && grid[i-1][j+2]==ele+1 && recursion(i-1,j+2,current+1,total,grid)) return true;
-        if(i<grid.length-1 && j>=2 && grid[i+1][j-2]==ele+1 && recursion(i+1,j-2,current+1,total,grid)) return true;
-        if(i<grid.length-1 && j<grid.length-2 && grid[i+1][j+2]==ele+1 && recursion(i+1,j+2,current+1,total,grid)) return true;
+        int n=grid.length-1;
+        if(grid[i][j]==7) System.out.println("hello");
+        if( i>=2 && j>=1 && recursion(i-2,j-1,current+1,total,grid)) return true;
+        if(i>=2 && j<n && recursion(i-2,j+1,current+1,total,grid)) return true;
+        if(i<(n-1) && j>=1 && recursion(i+2,j-1,current+1,total,grid)) return true;
+        if(i<(n-1) && j<n && recursion(i+2,j+1,current+1,total,grid)) return true;
+        if(i>=1 && j>=2 && recursion(i-1,j-2,current+1,total,grid))return true;
+        if(i>=1 && j<n-1 && recursion(i-1,j+2,current+1,total,grid)) return true;
+        if(i<n && j>=2 && recursion(i+1,j-2,current+1,total,grid)) return true;
+        if(i<n && j<n-1 && recursion(i+1,j+2,current+1,total,grid)) return true;
         return false;
 }
     public boolean checkValidGrid(int[][] grid) {
