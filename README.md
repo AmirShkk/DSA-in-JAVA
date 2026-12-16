@@ -75,6 +75,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0014-longest-common-prefix](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0031-next-permutation](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0031-next-permutation/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0039-combination-sum](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0039-combination-sum/) | Medium |
 | [0041-first-missing-positive](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0041-first-missing-positive/) | Hard |
 | [0046-permutations](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0051-n-queens/) | Hard |
@@ -232,6 +233,7 @@ problem solving in Leetcode and geeksforgeeks
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0022-generate-parentheses/) | Medium |
+| [0039-combination-sum](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0078-subsets/) | Medium |
