@@ -41,6 +41,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0022-generate-parentheses](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0022-generate-parentheses/) | Medium |
 | [0038-count-and-say](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0038-count-and-say/) | Medium |
 | [0043-multiply-strings](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0043-multiply-strings/) | Medium |
+| [0131-palindrome-partitioning](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0242-valid-anagram](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0242-valid-anagram/) | Easy |
 | [0257-binary-tree-paths](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0257-binary-tree-paths/) | Easy |
@@ -227,6 +228,7 @@ problem solving in Leetcode and geeksforgeeks
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0022-generate-parentheses/) | Medium |
 | [0085-maximal-rectangle](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0085-maximal-rectangle/) | Hard |
+| [0131-palindrome-partitioning](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
 ## Backtracking
@@ -238,6 +240,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0051-n-queens](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0078-subsets/) | Medium |
 | [0113-path-sum-ii](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0113-path-sum-ii/) | Medium |
+| [0131-palindrome-partitioning](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0257-binary-tree-paths](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0257-binary-tree-paths/) | Easy |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 ## Bit Manipulation
