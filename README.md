@@ -9,6 +9,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0003-longest-substring-without-repeating-characters](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0012-integer-to-roman](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0013-roman-to-integer/) | Easy |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0041-first-missing-positive](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0041-first-missing-positive/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
@@ -38,6 +39,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0012-integer-to-roman](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0014-longest-common-prefix/) | Easy |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0022-generate-parentheses/) | Medium |
 | [0038-count-and-say](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0038-count-and-say/) | Medium |
 | [0043-multiply-strings](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0043-multiply-strings/) | Medium |
@@ -235,6 +237,7 @@ problem solving in Leetcode and geeksforgeeks
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0046-permutations/) | Medium |
