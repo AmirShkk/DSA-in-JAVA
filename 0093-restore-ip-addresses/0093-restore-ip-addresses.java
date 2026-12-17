@@ -15,7 +15,7 @@ class Solution {
     int n=s.length();
     List<List<String>> ans=new ArrayList<>();
      List<String> innerans=new ArrayList<>();
-    if(n>12) return innerans;
+    if(n<4 || n>12) return innerans;
     recursion(ans,innerans,s,0);
     String combine ="";
     for(int i=0;i<ans.size();i++){
