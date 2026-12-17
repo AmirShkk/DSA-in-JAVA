@@ -102,6 +102,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0493-reverse-pairs](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0493-reverse-pairs/) | Hard |
 | [0503-next-greater-element-ii](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0526-beautiful-arrangement](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
@@ -232,6 +233,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0022-generate-parentheses](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0022-generate-parentheses/) | Medium |
 | [0085-maximal-rectangle](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0131-palindrome-partitioning/) | Medium |
+| [0526-beautiful-arrangement](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
 ## Backtracking
@@ -247,6 +249,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0113-path-sum-ii](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0113-path-sum-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0257-binary-tree-paths](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0257-binary-tree-paths/) | Easy |
+| [0526-beautiful-arrangement](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0526-beautiful-arrangement/) | Medium |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -258,6 +261,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0260-single-number-iii](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0260-single-number-iii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0342-power-of-four](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0342-power-of-four/) | Easy |
+| [0526-beautiful-arrangement](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0645-set-mismatch](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0645-set-mismatch/) | Easy |
 | [0861-score-after-flipping-matrix](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/) | Medium |
@@ -707,4 +711,8 @@ problem solving in Leetcode and geeksforgeeks
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0051-n-queens/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0526-beautiful-arrangement](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0526-beautiful-arrangement/) | Medium |
 <!---LeetCode Topics End-->
