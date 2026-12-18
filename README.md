@@ -26,6 +26,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0567-permutation-in-string](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0567-permutation-in-string/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0645-set-mismatch](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0645-set-mismatch/) | Easy |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [1396-design-underground-system](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1396-design-underground-system/) | Medium |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
@@ -168,6 +169,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0443-string-compression](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0443-string-compression/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0567-permutation-in-string](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0567-permutation-in-string/) | Medium |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
@@ -409,6 +411,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0684-redundant-connection](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0684-redundant-connection/) | Medium |
 | [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
@@ -490,6 +493,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0257-binary-tree-paths](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0257-binary-tree-paths/) | Easy |
 | [0450-delete-node-in-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
@@ -509,6 +513,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0200-number-of-islands](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0684-redundant-connection](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0684-redundant-connection/) | Medium |
 | [0721-accounts-merge](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0721-accounts-merge/) | Medium |
 | [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
@@ -547,6 +552,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0257-binary-tree-paths](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0257-binary-tree-paths/) | Easy |
 | [0450-delete-node-in-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
@@ -576,6 +582,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0450-delete-node-in-a-bst/) | Medium |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
