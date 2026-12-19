@@ -106,6 +106,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0414-third-maximum-number](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0414-third-maximum-number/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0493-reverse-pairs](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0493-reverse-pairs/) | Hard |
+| [0502-ipo](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0502-ipo/) | Hard |
 | [0503-next-greater-element-ii](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0526-beautiful-arrangement](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
@@ -285,6 +286,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0295-find-median-from-data-stream](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0414-third-maximum-number](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0414-third-maximum-number/) | Easy |
+| [0502-ipo](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0502-ipo/) | Hard |
 | [0532-k-diff-pairs-in-an-array](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0645-set-mismatch](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0645-set-mismatch/) | Easy |
@@ -377,6 +379,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0295-find-median-from-data-stream](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0355-design-twitter/) | Medium |
+| [0502-ipo](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0502-ipo/) | Hard |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0658-find-k-closest-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0743-network-delay-time](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0743-network-delay-time/) | Medium |
@@ -612,6 +615,7 @@ problem solving in Leetcode and geeksforgeeks
 | ------- | ------- |
 | [0134-gas-station](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0134-gas-station/) | Medium |
 | [0402-remove-k-digits](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0402-remove-k-digits/) | Medium |
+| [0502-ipo](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0502-ipo/) | Hard |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0861-score-after-flipping-matrix](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [1673-find-the-most-competitive-subsequence](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
