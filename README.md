@@ -98,6 +98,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0134-gas-station](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0134-gas-station/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0200-number-of-islands](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0200-number-of-islands/) | Medium |
+| [0218-the-skyline-problem](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0218-the-skyline-problem/) | Hard |
 | [0238-product-of-array-except-self](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0260-single-number-iii](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0260-single-number-iii/) | Medium |
@@ -282,6 +283,7 @@ problem solving in Leetcode and geeksforgeeks
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0056-merge-intervals/) | Medium |
 | [0148-sort-list](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0148-sort-list/) | Medium |
+| [0218-the-skyline-problem](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0218-the-skyline-problem/) | Hard |
 | [0242-valid-anagram](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0242-valid-anagram/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -304,16 +306,19 @@ problem solving in Leetcode and geeksforgeeks
 | [0148-sort-list](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0148-sort-list/) | Medium |
 | [0190-reverse-bits](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0191-number-of-1-bits/) | Easy |
+| [0218-the-skyline-problem](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0218-the-skyline-problem/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0493-reverse-pairs](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0493-reverse-pairs/) | Hard |
 | [0973-k-closest-points-to-origin](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0218-the-skyline-problem](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0218-the-skyline-problem/) | Hard |
 | [0493-reverse-pairs](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0493-reverse-pairs/) | Hard |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0218-the-skyline-problem](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0218-the-skyline-problem/) | Hard |
 | [0493-reverse-pairs](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0493-reverse-pairs/) | Hard |
 ## Merge Sort
 | Problem Name | Difficulty |
@@ -324,6 +329,7 @@ problem solving in Leetcode and geeksforgeeks
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0218-the-skyline-problem](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0218-the-skyline-problem/) | Hard |
 | [0493-reverse-pairs](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0493-reverse-pairs/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
@@ -375,6 +381,7 @@ problem solving in Leetcode and geeksforgeeks
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0218-the-skyline-problem](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0218-the-skyline-problem/) | Hard |
 | [0239-sliding-window-maximum](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0295-find-median-from-data-stream](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -737,4 +744,8 @@ problem solving in Leetcode and geeksforgeeks
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0526-beautiful-arrangement](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0526-beautiful-arrangement/) | Medium |
+## Sweep Line
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0218-the-skyline-problem](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0218-the-skyline-problem/) | Hard |
 <!---LeetCode Topics End-->
