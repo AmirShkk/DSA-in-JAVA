@@ -111,6 +111,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0502-ipo](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0502-ipo/) | Hard |
 | [0503-next-greater-element-ii](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0526-beautiful-arrangement](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0526-beautiful-arrangement/) | Medium |
+| [0529-minesweeper](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0529-minesweeper/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
@@ -421,6 +422,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0257-binary-tree-paths/) | Easy |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
+| [0529-minesweeper](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0529-minesweeper/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
@@ -467,6 +469,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0085-maximal-rectangle](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0130-surrounded-regions](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0200-number-of-islands/) | Medium |
+| [0529-minesweeper](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0529-minesweeper/) | Medium |
 | [0827-making-a-large-island](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0827-making-a-large-island/) | Hard |
 | [0861-score-after-flipping-matrix](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [0994-rotting-oranges](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0994-rotting-oranges/) | Medium |
@@ -526,6 +529,7 @@ problem solving in Leetcode and geeksforgeeks
 | [0199-binary-tree-right-side-view](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0207-course-schedule/) | Medium |
+| [0529-minesweeper](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0529-minesweeper/) | Medium |
 | [0547-number-of-provinces](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0547-number-of-provinces/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0684-redundant-connection](https://github.com/AmirShkk/DSA-in-JAVA/tree/main/0684-redundant-connection/) | Medium |
