@@ -1,6 +1,6 @@
-class triplet{
+class pair{
     String val;int level;int idx;
-    triplet(String val,int level){
+    pair(String val,int level){
         this.val=val;
         this.level=level;
     }
@@ -18,20 +18,24 @@ class Solution {
         return true;
     }
     public int ladderLength(String beginWord, String endWord, List<String> wordList) {
-    Queue<triplet> que=new LinkedList<>();
-    HashSet<String> hs=new HashSet<>();
-    que.add(new triplet(beginWord,1));
-    hs.add(beginWord);
+    Queue<pair> que=new LinkedList<>();
+    HashSet<String> hs=new HashSet<>(wordList);
+    que.add(new pair(beginWord,1));
     while(!que.isEmpty()){
-        triplet t=que.remove();
-        String word1=t.val;int level=t.level;int idx=t.idx;
-        if(word1.equals(endWord)) return level;
-        for(int i=0;i<wordList.size();i++){
-            if(!hs.contains(wordList.get(i))){
-             if(safe(word1,wordList.get(i))){
-                que.add(new triplet(wordList.get(i),level+1));
-                hs.add(wordList.get(i));
-            }
+        pair t=que.remove();
+        System.out.println(t.val);
+        String word=t.val;int level=t.level;
+        StringBuilder copyOfWord=new StringBuilder(word);
+        if(word.equals(endWord)) return level;
+        for(char ch='a';ch<='z';ch++){
+            for(int i=0;i<word.length();i++){
+                char ch2=copyOfWord.charAt(i);
+                copyOfWord.setCharAt(i,ch);
+                if(hs.contains(copyOfWord.toString())){
+                    que.add(new pair(copyOfWord.toString(),level+1));
+                    hs.remove(copyOfWord.toString());
+                }
+                copyOfWord.setCharAt(i,ch2);
             }
         }
     }
