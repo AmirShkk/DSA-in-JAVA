@@ -1,9 +1,8 @@
 class triplet{
     String val;int level;int idx;
-    triplet(String val,int level,int idx){
+    triplet(String val,int level){
         this.val=val;
         this.level=level;
-        this.idx=idx;
     }
 }
 class Solution {
@@ -21,7 +20,7 @@ class Solution {
     public int ladderLength(String beginWord, String endWord, List<String> wordList) {
     Queue<triplet> que=new LinkedList<>();
     HashSet<String> hs=new HashSet<>();
-    que.add(new triplet(beginWord,1,-1));
+    que.add(new triplet(beginWord,1));
     hs.add(beginWord);
     while(!que.isEmpty()){
         triplet t=que.remove();
@@ -30,7 +29,7 @@ class Solution {
         for(int i=0;i<wordList.size();i++){
             if(!hs.contains(wordList.get(i))){
              if(safe(word1,wordList.get(i))){
-                que.add(new triplet(wordList.get(i),level+1,i));
+                que.add(new triplet(wordList.get(i),level+1));
                 hs.add(wordList.get(i));
             }
             }
